@@ -1,0 +1,4 @@
+a= ["apple","banana","cat","orange","mango"]
+
+b=list(filter(lambda x: len(x)>5, a))
+print(b)
