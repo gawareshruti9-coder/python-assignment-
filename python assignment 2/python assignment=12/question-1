@@ -1,0 +1,7 @@
+def checkvowel(ch):
+if ch in ("a,e,i,o,u,A,E,I,O,U")
+print("it is consonant")
+
+ch=input("enter a character:")
+
+checkvowel(ch)
