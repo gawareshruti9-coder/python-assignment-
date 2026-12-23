@@ -1,0 +1,5 @@
+def binary(no):
+   print("binary equivalent:",bin(no)[2:1])
+
+no=int(input("enter a number:"))
+binary(no)
