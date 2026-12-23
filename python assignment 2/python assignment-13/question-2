@@ -1,0 +1,6 @@
+def area(r):
+    ans=3.14*r*r
+    print("area of circle:",ans)
+
+r=float(input("enter radius:"))
+area (r)
