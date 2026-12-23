@@ -1,0 +1,8 @@
+addition=lambda no1,no2:no1+no2
+
+
+a=int(input("enter first number:"))
+b=int(input("enter second number:"))
+
+ret=addition(a,b)
+print("addition is:",ret)
