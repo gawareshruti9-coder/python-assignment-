@@ -1,0 +1,7 @@
+even=lambda no:no%2==0
+
+value=int(input("enter number:"))
+
+ret=even(value)
+
+print(ret)
