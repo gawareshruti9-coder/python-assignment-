@@ -1,0 +1,4 @@
+square=lambda no:no*no
+value=int(input("enter number:"))
+ret=square(value)
+print("square is:",ret)
