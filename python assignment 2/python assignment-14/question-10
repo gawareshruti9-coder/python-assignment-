@@ -1,0 +1,10 @@
+largest=lambda no1,no2,no3:
+max(no1,no2,no3)
+
+
+a=int(input("enter first number:"))
+b=int(input("enter second number:"))
+c=int(input("enter third number:"))
+
+ret=largest(a,b,c)
+print("largest number is:",ret)
