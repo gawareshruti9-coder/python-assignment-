@@ -1,0 +1,7 @@
+divisible=lambda no:no % 5==0
+
+value=int(input("enter number:"))
+
+ret=divisible(value)
+
+print(ret)
