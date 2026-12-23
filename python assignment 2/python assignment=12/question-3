@@ -1,0 +1,13 @@
+def arithmetic(n01,no2):
+   print("addition:"no1+no2)
+   print("substractiontion:"no1-no2)
+   print("multiplication:"no1*no2)
+if no2=0:
+print("division:",no1/no2)
+ else:
+print("division is not possible
+
+no1=int(input("enter first number:"))
+no2=int(input("enter second number:"))
+
+arithmetic(no1 ,no2)
