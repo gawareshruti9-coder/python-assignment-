@@ -1,0 +1,5 @@
+def cube(num):
+print("cube is:",num*num*num)
+
+n=int(input("enter a number:"))
+cube(n)
